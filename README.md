@@ -1,3 +1,4 @@
+# this is my first learning to commit
 # Expense Tracker (Python)
 
 A simple CLI-based expense tracker.
